@@ -132,6 +132,5 @@ These items still need decisions or real values (see Part 3 of the spec):
 - EmailJS keys, plus the address that leads should go to (set in the EmailJS template)
 - Product photos in `images/`
 - Keep or drop the layout consult (`OFFER_LAYOUT_CONSULT`)
-- Confirm delivery and setup is offered, or remove that point from `CONFIG.why.points`
 - Review the HON/Lorell blurbs, "serving Kansas businesses", "Real people on your quote", and "We can order far more than what's shown here"
 - Confirm `mainSiteUrl`

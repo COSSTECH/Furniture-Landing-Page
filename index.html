@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Office Furniture | HON &amp; Lorell | Central Office Service &amp; Supply</title>
-<meta name="description" content="Desks, seating, storage, and conference furniture from HON and Lorell. Request a quote from your local Kansas office dealer.">
+<meta name="description" content="Desks, seating, storage, and conference furniture from HON, Lorell, and other major brands. Request a quote from your local Kansas office dealer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
@@ -255,12 +255,11 @@
     section { padding: 88px 0; }
     .hero { padding: 104px 0 96px; }
     .brand-grid { grid-template-columns: 1fr 1fr; }
-    .why-grid { grid-template-columns: 1fr 1fr; gap: 28px 36px; }
+    .why-grid { grid-template-columns: repeat(3, 1fr); gap: 28px 36px; }
     .form-card { padding: 32px; }
   }
   @media (min-width: 960px) {
     .cat-grid { grid-template-columns: repeat(3, 1fr); }
-    .why-grid { grid-template-columns: repeat(4, 1fr); }
     .quote-grid { grid-template-columns: 1.6fr 1fr; gap: 48px; align-items: start; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -421,7 +420,7 @@ const CONFIG = {
 
   hero: {
     headline: 'Office furniture for <span class="accent">every workspace</span>',
-    subhead: 'Quality desks, seating, storage, and more from HON and Lorell, from the same local team you trust for copiers, printers, and technology.',
+    subhead: 'Quality desks, seating, storage, and more from HON, Lorell, and other major brands, all through the same local team you trust for copiers, printers, and technology.',
     primaryButton: 'Request a quote',
     secondaryButton: 'Call us',
     callPopupLabel: 'Give us a call', // desktop: the Call us button shows the number in a popup
@@ -429,7 +428,7 @@ const CONFIG = {
   },
 
   brands: {
-    heading: 'Two brands. One easy place to buy.',
+    heading: 'HON and Lorell, plus other major brands',
     intro: "Whether you're furnishing a single desk or an entire floor, we can help you find the right fit and budget.",
     fitLabel: 'Good fit for',
     linkLabel: 'View catalog',
@@ -449,7 +448,7 @@ const CONFIG = {
         link: '',
       },
     ],
-    footerLine: "Not sure which brand suits your space? <a href=\"#quote\" class=\"js-quote\">Tell us what you need</a> and we'll point you in the right direction.",
+    footerLine: "We also carry furniture from other major manufacturers. Have a brand in mind, or not sure what suits your space? <a href=\"#quote\" class=\"js-quote\">Tell us what you need</a> and we'll point you in the right direction.",
   },
 
   categories: {
@@ -468,12 +467,11 @@ const CONFIG = {
   },
 
   why: {
-    heading: 'Why work with COSS',
+    heading: 'Why work with Central Office',
     points: [
-      { title: 'Local and familiar',            text: "A Kansas-based dealer that's here before and after the sale." },
-      { title: 'One vendor, fewer headaches',   text: 'Copiers, printers, technology, and furniture, all through one team.' },
-      { title: 'Delivery and setup',            text: 'We help get it delivered and in place.' }, // VERIFY before launch
-      { title: 'Real people on your quote',     text: 'Talk to someone who knows your business, not a call center.' },
+      { title: 'One contact',            text: 'Furniture, copiers, computer tech, and supplies, all through one team.' },
+      { title: 'Delivery and assembly',  text: 'Included every time.' },
+      { title: 'Personal care',          text: 'Work with people who learn how you like things done.' },
     ],
   },
 
@@ -563,7 +561,7 @@ const CONFIG = {
     else img.addEventListener('error', swap);
   });
 
-  // Why COSS
+  // Why Central Office
   document.getElementById('why-grid').innerHTML = CONFIG.why.points.map((p) => `
     <div class="why-item"><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></div>`).join('');
 
