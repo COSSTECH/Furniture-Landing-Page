@@ -90,12 +90,7 @@
       var(--bg-alt);
     border-bottom: 1px solid var(--line);
   }
-  .hero-brand {
-    font-family: var(--font-head); font-weight: 600; font-size: 1.05rem;
-    letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted);
-    margin-bottom: 28px;
-  }
-  .hero-brand span { color: var(--blue-text); }
+  .hero-logo { display: block; width: clamp(170px, 46vw, 250px); height: auto; margin-bottom: 28px; }
   .hero h1 {
     font-size: clamp(2.8rem, 11vw, 5.2rem);
     text-transform: uppercase;
@@ -278,7 +273,7 @@
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="hero-brand" data-copy="companyShort"></div>
+    <img class="hero-logo" src="images/logo.png" alt="Central Office Service &amp; Supply" width="640" height="438">
     <h1 id="hero-headline"></h1>
     <p class="hero-sub" data-copy="hero.subhead"></p>
     <div class="hero-actions">
@@ -417,7 +412,6 @@ const CONFIG = {
 
   // Contact info
   company:      'Central Office Service & Supply',
-  companyShort: 'COSS <span>/</span> Office Furniture',
   phone:   { display: '785-632-2177', tel: '+17856322177' },
   email:   'sales@centralofficesupply.com',
   address: '421 Lincoln Ave., Clay Center, KS 67432',

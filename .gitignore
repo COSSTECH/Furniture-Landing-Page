@@ -1,0 +1,13 @@
+# Original / source images dropped in the main folder.
+# Only the web-ready copies in images/ belong in the repo.
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.avif
+/*.gif
+
+# Files Windows and macOS create on their own
+Thumbs.db
+desktop.ini
+.DS_Store

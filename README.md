@@ -7,9 +7,13 @@ Everything is in `index.html`: HTML, CSS, and JS, with no build step. The only e
 ```
 furniture landing page/
 ├── index.html    (the whole page)
-├── README.md
-└── images/       (create this folder and add your category photos; see below)
+├── README.md     (this guide)
+├── .gitignore    (keeps original/source images in the main folder out of the public repo)
+├── .nojekyll     (empty; tells GitHub Pages to publish the files as-is, without its Jekyll step)
+└── images/       (web-ready logo and category photos; see below)
 ```
+
+The logo is `images/logo.png`, with a transparent background so it sits cleanly on the page. To replace it, save the new logo over that file. A PNG with a transparent background, about 640px wide, works best.
 
 To test locally, open `index.html` in a browser.
 
